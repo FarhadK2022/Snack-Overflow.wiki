@@ -1,4 +1,4 @@
-Snack Overflow, a StackOverflow clone, is a website for users to share questions, comments, and concerns about their favorite snacks!
+Snack-Overflow, a StackOverflow clone, is a website for users to share questions, comments, and concerns about their favorite snacks!
 
 ## 1. New account creation, log in, log out, and guest/demo login
 
