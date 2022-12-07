@@ -64,7 +64,7 @@ When I'm on the `/questions/:questionId` page:
 
 * As a logged in user, I want to be able to edit my Question by clicking an Edit button associated with the Question anywhere that Question appears.
 
-When I'm on the `/questions`, `/questions/:questionId`, or `/users/:userId/questions` pages:
+When I'm on the `/questions/:questionId` page:
 
 * I can click "Edit" to make permanent changes to Questions I have posted.
 * So that I can fix any errors I make in my Questions
@@ -73,7 +73,7 @@ When I'm on the `/questions`, `/questions/:questionId`, or `/users/:userId/quest
 
 * As a logged in user, I want to be able to delete my Questions by clicking a Delete Button associated with the Question anywhere that Question appears.
 
-When I'm on the `/questions`, `/questions/:questionId`, or `/users/:userId/questions` pages:
+When I'm on the `/questions/:questionId` page:
 
 * I can click "Delete" to permanently delete a Question I have posted.
 
