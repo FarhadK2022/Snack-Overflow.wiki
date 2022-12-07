@@ -23,9 +23,11 @@ Snack-Overflow, a StackOverflow clone, is a website for users to share questions
 
 ## 4. Upvotes/ Downvotes
 
-* Logged in users can Upvote/ Downvote Questions.
-* Logged in users can change and remove their Upvote/ Downvote from Questions.
-* All users, and unregistered visitors, can see the total sum of the votes on a Question.
+* Logged in users can Upvote Questions.
+* Logged in users can Upvote/ Downvote Answers.
+* Logged in users can change and remove their Upvote/ Downvote from Answers.
+* All users, and unregistered visitors, can see the total likes on a Question.
+* All users, and unregistered visitors, can see the total sum of the Upvotes/ Downvotes on an Answer.
 
 ## 5. Search Bar
 
