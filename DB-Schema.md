@@ -1,4 +1,4 @@
-![Database Schema](https://files.slack.com/files-pri/T03GU501J-F04EB9QCSMA/image.png)
+![](image.png)
 
 Table Questions {
   id int pk
