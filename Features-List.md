@@ -5,6 +5,7 @@ Snack-Overflow, a StackOverflow clone, is a website for users to share questions
 * Users can sign up, log in, and log out.
 * Users can use a demo log in to try the site.
 * Users can't create a question, create an answer, or vote without being logged in.
+* Unregistered visitors can't create a question, create an answer, or vote.
 * Upon logging in, Users are directed to the page they were viewing prior to log-in.
 * Upon logging out, Users are directed to the home page.
 
