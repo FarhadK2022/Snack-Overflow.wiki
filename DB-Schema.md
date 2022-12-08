@@ -1,4 +1,3 @@
-![](image.png)
 
 Table Questions {
   id int pk
