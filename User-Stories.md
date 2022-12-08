@@ -87,9 +87,11 @@ When I'm on the `/questions/:questionId` page:
 
 When I’m on the `/questions/:questionId` page:
 
-* I can either Downvote or Upvote the Question.
+* I can either Downvote or Upvote the best Answer.
 
-* So that I can interact with the community based on how good of a question was asked.
+* I can Like the Question.
+
+* So that I can interact with the community based on how good of a question was asked, and my thoughts on the best Answer.
 
 ## View Vote:
 
@@ -97,11 +99,13 @@ When I’m on the `/questions/:questionId` page:
 
 When I’m on the `/questions` page:
 
-* I can view the vote score next to the questions itself
+* I can view the Like score next to the questions themselves.
 
 When I’m on the `/questions/:questionId`:
 
-* I can view the vote score next to the question with the Upvote and Downvote buttons.
+* I can view the vote score next to the Question with the Like button.
+
+* I can view the vote score next to the Answer with the Upvote and Downvote buttons.
 
 ## Update Vote:
 
@@ -109,7 +113,9 @@ When I’m on the `/questions/:questionId`:
 
 When I’m on the `/questions/:questionId` page:
 
-* I can change how I voted based on changes on my opinion on the Snack problem.
+* I can change how I voted based on changes on my opinion on the Snack Question.
+
+* I can change how I voted based on changes on my opinion on the Snack Answer.
 
 ## Deleting Vote:
 
